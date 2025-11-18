@@ -1,0 +1,406 @@
+1:"$Sreact.fragment"
+2:I[69577,["5707","static/chunks/5707-f5f28b909f188dc8.js","8415","static/chunks/8415-0f4b3e43be24b652.js","9173","static/chunks/9173-de69acbeb7667b03.js","3163","static/chunks/3163-e9fbe51913621242.js","7177","static/chunks/app/layout-b50956ffd251c27e.js"],"default"]
+3:I[5379,["5707","static/chunks/5707-f5f28b909f188dc8.js","8415","static/chunks/8415-0f4b3e43be24b652.js","9173","static/chunks/9173-de69acbeb7667b03.js","3163","static/chunks/3163-e9fbe51913621242.js","7177","static/chunks/app/layout-b50956ffd251c27e.js"],"ThemeProvider"]
+4:I[9766,[],""]
+5:I[98924,[],""]
+6:I[78870,["5707","static/chunks/5707-f5f28b909f188dc8.js","8415","static/chunks/8415-0f4b3e43be24b652.js","9173","static/chunks/9173-de69acbeb7667b03.js","3163","static/chunks/3163-e9fbe51913621242.js","7177","static/chunks/app/layout-b50956ffd251c27e.js"],"AiAgentFab"]
+7:I[74744,["5707","static/chunks/5707-f5f28b909f188dc8.js","8415","static/chunks/8415-0f4b3e43be24b652.js","9173","static/chunks/9173-de69acbeb7667b03.js","3163","static/chunks/3163-e9fbe51913621242.js","7177","static/chunks/app/layout-b50956ffd251c27e.js"],"ToastContainer"]
+9:I[24431,[],"OutletBoundary"]
+b:I[15278,[],"AsyncMetadataOutlet"]
+d:I[24431,[],"ViewportBoundary"]
+f:I[24431,[],"MetadataBoundary"]
+10:"$Sreact.suspense"
+12:I[55193,["6711","static/chunks/8e1d74a4-7ec7ab0f3afecc41.js","2619","static/chunks/2619-04bc32f026a0d946.js","4219","static/chunks/app/global-error-48b09e0b7a33a0a0.js"],"default"]
+:HL["/_next/static/css/0d00d8ba2575bd83.css","style"]
+:HL["/_next/static/css/1900dcf88478ae46.css","style"]
+0:{"P":null,"b":"Ixzq6Ic01AYa8u0Gbv0b1","p":"","c":["","career",""],"i":false,"f":[[["",{"children":["career",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d00d8ba2575bd83.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/1900dcf88478ae46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"__variable_188709 __variable_9a8899 antialiased transition-colors duration-300","children":["$","$L2",null,{"children":["$","$L3",null,{"attribute":"class","defaultTheme":"system","enableSystem":true,"children":[["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L6",null,{}],["$","$L7",null,{}]]}]}]}]}]]}],{"children":["career",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8",null,["$","$L9",null,{"children":["$La",["$","$Lb",null,{"promise":"$@c"}]]}]]}],{},null,false]},[["$","$1","l",{"children":[["$","div",null,{"className":"text-center py-12","children":[["$","div",null,{"className":"h-16 bg-gray-200 animate-pulse rounded w-1/3 mx-auto mb-6"}],["$","div",null,{"className":"h-6 bg-gray-200 animate-pulse rounded w-2/3 mx-auto"}]]}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6","children":[["$","div","1",{"className":"h-96 bg-gray-200 animate-pulse rounded"}],["$","div","2",{"className":"h-96 bg-gray-200 animate-pulse rounded"}],["$","div","3",{"className":"h-96 bg-gray-200 animate-pulse rounded"}]]}]]}],[],[]],false]},null,false],["$","$1","h",{"children":[null,[["$","$Ld",null,{"children":"$Le"}],null],["$","$Lf",null,{"children":["$","div",null,{"hidden":true,"children":["$","$10",null,{"fallback":null,"children":"$L11"}]}]}]]}],false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+a:null
+13:I[80622,[],"IconMark"]
+c:{"metadata":[["$","title","0",{"children":"Global Infosoft - Innovative Software Solutions & Digital Services"}],["$","meta","1",{"name":"description","content":"Discover cutting-edge software development, digital transformation, and IT consulting services at Global Infosoft. We build innovative solutions that drive business growth and success."}],["$","link","2",{"rel":"icon","href":"/favicon.ico?v=2"}],["$","$L13","3",{}]],"error":null,"digest":"$undefined"}
+11:"$c:metadata"
+14:I[8397,["5707","static/chunks/5707-f5f28b909f188dc8.js","8024","static/chunks/8024-10ea38a22915d993.js","2619","static/chunks/2619-04bc32f026a0d946.js","416","static/chunks/416-c0e8d59e916ecb56.js","208","static/chunks/208-c6d55a755062f649.js","7751","static/chunks/7751-c01e47560133722b.js","8415","static/chunks/8415-0f4b3e43be24b652.js","989","static/chunks/989-4801083a2a961c8b.js","7641","static/chunks/7641-4cabd5aa7ed9d952.js","9897","static/chunks/9897-3bedfe1b6676274d.js","593","static/chunks/593-faef781af43f0f90.js","4257","static/chunks/app/career/page-f20055ecc88fbaef.js"],"default"]
+15:I[97494,["5707","static/chunks/5707-f5f28b909f188dc8.js","8024","static/chunks/8024-10ea38a22915d993.js","2619","static/chunks/2619-04bc32f026a0d946.js","416","static/chunks/416-c0e8d59e916ecb56.js","208","static/chunks/208-c6d55a755062f649.js","7751","static/chunks/7751-c01e47560133722b.js","8415","static/chunks/8415-0f4b3e43be24b652.js","989","static/chunks/989-4801083a2a961c8b.js","7641","static/chunks/7641-4cabd5aa7ed9d952.js","9897","static/chunks/9897-3bedfe1b6676274d.js","593","static/chunks/593-faef781af43f0f90.js","4257","static/chunks/app/career/page-f20055ecc88fbaef.js"],"default"]
+16:T63c,Skills: Reporting, Financial Data Management, Troubleshooting
+As a senior Hyperion EPM analyst developer, you will be responsible for support of Activision Blizzard’s planning, reporting, and profitability applications and development of new features to meet the needs of our users. The EPM Analyst Developer will need to have an advanced level of knowledge of Oracle EPM Planning (EPBCS), Profitability and Cost Management (PCMCS), and Enterprise Data Management Cloud services (EDMCS), and a good understanding of general business and accounting processes.
+
+EPM Analyst Developer will have a passion to improve our users’ productivity while maintaining appropriate business compliance controls. The EPM Analyst Developer will be flexible in changing priorities and associated work activities to meet the changes in the business.
+
+Priorities can often change in a fast-paced environment like ours, so this role includes, but is not limited to, the following responsibilities:
+
+Validate financial data to establish trust in the data in EPM Planning and Profitability applications
+
+Participate in all scheduled and non-scheduled maintenance windows
+
+Respond to problem tickets from users to resolve application issues, assess business impact and priority
+
+Support Planning applications by resolving issues submitted by users and assist them with their questions
+
+Develop and/or modify scripts, business rules, Planning forms, SQL codes,
+
+automation packages
+
+Create and/or modify data integration rules and data maps, and perform data loads and exports to assist with unscheduled data backups.17:T6dd,Skills: Architecture, Leadership, Integration
+Job Description:
+
+Seeking Solution Architects who are dedicated to leveraging the capabilities of the ServiceNow Telecom Industry Solutions in conjunction with Wipro’s market-leading technical and industry expertise to offer exceptional solutions to global clients. The role involves working with our clients through their transformation journey, helping them realize and communicate the associated benefits. ServiceNow Solution Consultants will identify opportunities, lead execution activities, and balance technical expertise with a business-focused mindset to shape, sell, and deliver ServiceNow-enabled transformation programs.
+
+  ServiceNow Platform skills, telecom industry experience, and infrastructure/network experience.
+·    10+ Years of Industry Experience
+·    6+ years in architecting, developing, implementing ServiceNow solutions
+· 4+ years advising customers on ServiceNow architecture, integrations, and implementation roadmaps.
+·    3+ Years in ServiceNow solution architecture consulting
+
+·    Managed ServiceNow development teams
+
+·    Worked in a global delivery model.
+
+   Client/customer management, reporting, and stakeholder management.
+
+· Supported pre-sales, delivered solution presentations.
+
+Key Responsibilities:
+
+Act as trusted advisors by showcasing deep ServiceNow knowledge and delivering exceptional value to ensure repeat business.
+
+·    Drive building Telco Industry solutions/PoC using ServiceNow Platform
+
+· Execute consulting assignments, driving technology innovation with ServiceNow Workflows and Platform.
+
+·    Demonstrate skills in planning, consulting, requirement analysis, design, and delivery of ServiceNow Platform, workflow and Industry solutions18:Tab6,Skills: AEM Forms, Adaptive Forms, OSGi, Sling, Apache Flex
+Roles and Responsibilities
+Collaborate with cross-functional teams to define, design, and develop dynamic and scalable solutions that integrate seamlessly with the company's existing systems.
+Implement and customize backend solutions to support efficient and secure form management, ensuring solutions are in line with functional and technical requirements.
+Maintain and enhance existing form modules, ensuring they are up-to-date with the latest functionalities and performance optimizations.
+Design, develop, and deploy features that ensure the reliability and performance of forms, meeting specific business needs and user demands.
+Perform code reviews and provide constructive feedback to maintain high standards of software quality and best practices of software development.
+Identify bottlenecks and bugs, and devise solutions to address these issues promptly and efficiently.
+Maintain documentation as code evolves to ensure easy understanding and maintenance by other team members.
+Participate in sprint planning meetings, providing insights for technical feasibility and implementation details.
+Required Qualifications
+Proven experience in building robust and scalable backend solutions within dynamic and fast-paced environments.
+Strong understanding of modern software architecture and design principles, with a focus on high performance and reliability.
+Solid experience in debugging and troubleshooting complex software issues.
+Excellent analytical skills, with the ability to understand complex systems and translate user requirements into technical specifications.
+Effective communication skills and the ability to work collaboratively in a team environment.
+Proficient in integrating diverse systems to create a seamless user experience.
+Demonstrated ability to work on complex projects that require a high level of attention to detail and adherence to best practices.
+Key Responsibilities
+Ensure the technical feasibility and scalability of proposed solutions while maintaining a focus on customer experience and performance.
+Participate in the full software development lifecycle, including requirements gathering, design, development, testing, deployment, and maintenance.
+Implement security and data protection measures, ensuring that sensitive data is handled in accordance with organizational policies and industry best practices.
+Develop and execute unit test cases, integration tests, and stress tests for developed code, ensuring quality standards are met before deployment.
+Proactively research and implement innovative approaches that improve backend development processes and contribute to continuous improvement efforts.
+ Working Hours: 8–9 Hours/Day
+19:Tbb4,Roles and Responsibilities
+Lead and manage offshore data science projects specifically in the life sciences sector, ensuring alignment with overall business goals.
+Coordinate with cross-functional teams to ensure the seamless execution of data-driven initiatives, providing leadership and direction as needed.
+Develop and implement robust data science models and algorithms to address key business questions within life sciences.
+Facilitate communication between onshore and offshore teams to ensure project objectives are met effectively and efficiently.
+Maintain a comprehensive understanding of the latest advancements in data science and machine learning, applying cutting-edge approaches as appropriate to ongoing projects.
+Ensure continuous quality improvement and risk management across all project phases, delivering high-quality outputs on time and within budget.
+Conduct regular progress reviews with stakeholders, addressing any issues or concerns promptly and effectively.
+Required Qualifications
+Proven experience in leading data science teams, preferably within the life sciences sector, showcasing successful project delivery and team management.
+Strong knowledge and practical experience in applying data science and machine learning techniques to real-world problems.
+Advanced degree in a relevant field such as data science, computer science, or life sciences with a solid foundation in quantitative and analytical skills.
+Demonstrated project management skills with the ability to oversee multiple projects simultaneously, managing resources and timelines effectively.
+Excellent communication and interpersonal skills, with the capability to liaise effectively with diverse teams and stakeholders across global locations.
+Strong problem-solving and decision-making skills, able to translate complex data insights into actionable strategies.
+Proficiency in programming languages commonly used in data science, such as Python or R, and experience with data visualization tools.
+Key Responsibilities
+Lead offshore data science operations in Pune, Maharashtra, India, ensuring the delivery of high-quality analytical solutions to the life sciences industry.
+Partner with global stakeholders to define project scopes, objectives, and success metrics, aligning them with strategic priorities.
+Foster a collaborative and innovative work environment, championing best practices and continuous improvement in data science methodologies.
+Mentor and develop talent within the team, providing guidance, feedback, and career development opportunities to junior team members.
+Identify opportunities for growth and expansion of data science capabilities within life sciences projects, advocating for investment in new tools and technologies.
+Ensure regulatory compliance and ethical standards are met in all analytical processes and project deliveries.
+Drive the adoption of automated, efficient workflows, enhancing the analytical capabilities and performance across all offshore operations.1a:Tb1f,Roles and Responsibilities
+Design, develop, and maintain back-end components and services for our main products.
+Collaborate with cross-functional teams to define, design, and ship new features.
+Ensure the performance, scalability, and reliability of applications by implementing best practices in software architecture.
+Develop high-quality code that meets our industry-leading standards for performance and reliability.
+Revise, update, and refactor code as necessary to improve system efficiency.
+Participate in code reviews, providing constructive feedback and ensuring code quality and standards.
+Manage and contribute to the overall system architecture with a focus on enhancing application and platform performance.
+Investigate and resolve complex technical issues across various environments and platforms.
+Stay updated with the latest trends and technologies in backend development and actively integrate them into projects.
+Working Hours: 8–9 Hours/Day
+Required Qualifications
+Proven experience in developing scalable backend services using a modern programming language.
+Strong knowledge and hands-on experience with system architecture and design patterns.
+Demonstrated experience in developing reliable, high-quality systems and a track record of successful project delivery.
+In-depth understanding of distributed systems, microservices, and service-oriented architecture.
+Experience in working with databases, both SQL and NoSQL, ensuring data integrity and performance optimization.
+Ability to work in a fast-paced environment with changing requirements and tight deadlines.
+Strong analytical and problem-solving skills, with the ability to understand complex technical concepts.
+Proficiency in version control systems and collaborative development workflows.
+Excellent written and verbal communication skills, capable of conveying complex ideas concisely.
+Key Responsibilities
+Lead the design and development of backend services, ensuring high performance and responsiveness.
+Guide and mentor junior developers, providing technical guidance and fostering a culture of continuous learning.
+Participate in the definition and refinement of product requirements to deliver extensible and maintainable solutions.
+Conduct thorough testing and debugging activities to ensure code quality and system reliability.
+Collaborate with DevOps teams to streamline deployment processes and improve infrastructure automation.
+Monitor system performance and address potential issues to maintain high availability and reliability.
+Contribute to the documentation of processes, workflows, and system designs for team alignment and clarity.
+Must-Have Skills:
+Golang
+Java or Node.js (any one is mandatory)
+This position is located onsite in Bengaluru, Karnataka, India, and requires collaboration with various global teams to achieve project success.
+
+1b:T8d8,Roles and Responsibilities
+Lead and mentor a team of software developers, fostering an environment of collaboration and continuous improvement.
+Design, implement, and maintain scalable and efficient system architectures tailored to meet the business needs.
+Coordinate with cross-functional teams to define, design, and deliver new functionalities.
+Drive the adoption of best practices regarding design, coding, and performance tuning.
+Oversee the life cycle of software development projects, from initial conception to deployment and maintenance.
+Ensure coding standards and best practices are consistently applied across the development team.
+Provide technical insight and guidance on complex design and technical issues.
+Conduct regular code reviews to ensure the application of best practices in code quality.
+Communicate project status, risks, and opportunities to stakeholders and management regularly.
+Develop, update, and optimize documentation for architecture, design, and user guidelines.
+Working Hours: 8–9 Hours/Day
+Required Qualifications
+Location: The position requires working onsite in Hyderabad, Telangana, India.
+Proven experience in leading development teams, ideally in a leadership role.
+Strong managerial, communication, and interpersonal skills.
+Extensive experience in system architecture and the ability to create scalable and robust systems.
+Demonstrated ability to work under pressure and deliver exceptional enterprise solutions within stringent timelines.
+Demonstrated problem-solving abilities and a proactive approach to technical challenges.
+Ability to work and thrive in a fast-paced environment and learn rapidly.
+Key Responsibilities
+Ensure timely delivery of software projects with an emphasis on quality and customer satisfaction.
+Collaborate with other technology heads, project managers, and business leaders to prioritize projects and deliver results.
+Lead the architectural discussions and decisions to craft robust and secure systems adhering to the latest industry standards.
+Identify and implement process improvements to enhance the team's productivity and efficiency.
+Keep abreast of industry trends, software platforms, and developments, and implement these innovations to advance the company's technology platform.1c:Tbe7,Roles and Responsibilities:
+Design, implement, and maintain efficient automation frameworks specifically for mobile platforms.
+Collaborate with software developers and other stakeholders to understand product functionality and create robust automated test scripts.
+Participate in product design reviews to provide input on functional requirements, product designs, schedules, and potential impact on testing processes.
+Conduct thorough testing of mobile applications, identifying and documenting bugs thoroughly and in a timely manner.
+Engage in continuous research and evaluation of new tools and technologies to optimize current processes and improve the quality of testing.
+Work closely with cross-functional teams to ensure seamless integration of functions and test automation tools.
+Provide timely updates to stakeholders on the testing progress and any issues encountered with proposed solutions.
+Train and mentor junior team members to enhance the overall quality assurance and testing capabilities of the team.
+Develop and maintain comprehensive test cases and test plans to ensure software functionality matches client expectations and business requirements.
+| ⏰ 1 Year | 9 Hrs/Day
+Required Qualifications:
+Strong understanding of mobile application development processes and technologies.
+Proven experience in designing and developing automation frameworks for mobile platforms.
+Proficiency in programming languages commonly used for mobile automation testing.
+Experience in testing methodologies, types, and scripting, with an emphasis on mobile platforms.
+Demonstrated experience in identifying issues in mobile applications and proposing actionable solutions.
+Excellent analytical skills and attention to detail.
+Strong verbal and written communication skills, with experience working in collaborative teams.
+Familiarity with agile methodologies and environments.
+A proactive approach to problem-solving and expertise in handling multiple tasks and deadlines.
+Ability to work on-site at Bengaluru, Karnataka, India.
+Key Responsibilities:
+Automate repetitive tasks and processes to increase efficiency and ensure consistency in testing.
+Conduct regular updates and maintenance of automated test scripts to ensure accuracy and relevance.
+Lead the testing of mobile applications, facilitating the identification and resolution of defects.
+Develop detailed test plans aligning with technical and business requirements for each project.
+Document software defects using a bug tracking system and communicate these to the development team.
+Coordinate with product management and development teams to align on software release readiness and quality.
+Continuously enhance and develop knowledge of best practices in mobile testing and automation.
+Take active ownership of continuous improvement initiatives within the testing department.
+Mobile Test Automation – Appium
+Test Dev using Kotlin (Android) or Swift (iOS)
+Frameworks – Espresso / XCUITest
+Strong in Testing Principles & Methodologies
+Excellent Problem-Solving & Communication
+1d:Tca6,Roles and Responsibilities
+Design, develop, and maintain robust and scalable Python applications for various projects.
+Collaborate with cross-functional teams to gather and analyze requirements and translate them into technical specifications.
+Lead code reviews and ensure adherence to best practices and coding standards.
+Identify and fix bottlenecks and bugs, and enhance application performance to ensure seamless functionality.
+Stay updated with the latest industry trends and technologies to ensure our software solutions are at the forefront of innovation.
+Provide mentorship and guidance to junior developers, fostering a collaborative and productive work environment.
+Develop and implement system design strategies that align with business objectives and improve system efficiency.
+Participate in architectural discussions and contribute to decision-making processes regarding technical solutions.
+Ensure the implementation of robust security measures and regular maintenance of the developed software.
+Generate and maintain comprehensive technical documentation for reference and training purposes.
+100% Remote | 8 Hrs/Day | Contract-to-Hire
+Required Qualifications
+Proven experience as a senior-level developer with a deep understanding of Python programming.
+Extensive experience in building and deploying machine learning models and algorithms.
+Proficiency in designing systems architecture and understanding distributed systems.
+Strong problem-solving skills and ability to troubleshoot complex issues effectively.
+Excellent communication and teamwork skills, with a sharp attention to detail.
+Demonstrated ability to lead small- to medium-sized development projects independently.
+Ability to work in a remote setup while maintaining strong organizational skills and dedicated work ethics.
+Strong understanding of software development life cycle methodologies, including Agile and Scrum.
+Prior experience in mentoring and guiding development teams is highly advantageous.
+Bachelor’s or master’s degree in computer science, engineering, or a related field, or equivalent practical experience.
+Key Responsibilities
+Oversee the end-to-end development of software projects from concept to deployment.
+Collaborate with product managers and stakeholders to create innovative software solutions tailored to meet business goals.
+Advise on technological choices, tools, and frameworks that optimize development processes and project outcomes.
+Leadership role in conducting code reviews, providing feedback, and ensuring the highest quality of code output.
+Drive continuous integration, testing, and deployment practices to achieve automated development pipelines.
+Deliver targeted and effective training sessions to internal teams as part of knowledge-sharing and skill development initiatives.
+Act as a technical expert on system architecture and software engineering best practices within the development team.
+Coordinate with quality assurance teams to ensure software solutions meet established quality standards.
+Seek feedback and continuously enhance existing systems and processes to improve reliability and efficiency.
+Facilitate and participate in project post-mortems to document and share insights for future projects.
+1e:T917,Roles and Responsibilities
+Develop and implement advanced machine learning models and algorithms, focusing on natural language processing techniques to enhance product features.
+Collaborate closely with cross-functional teams to integrate machine learning solutions into the product pipeline, ensuring seamless deployment and function.
+Conduct research on the latest advancements in machine learning and NLP to propose innovative solutions and keep the product offerings at the cutting edge.
+Maintain, optimize, and scale existing machine learning models and systems to ensure high performance and reliability.
+Design and construct scalable architectures and data pipelines suitable for handling large datasets and complex models.
+Provide mentorship and technical guidance to junior engineers and other team members, fostering a culture of continuous learning and development.
+100% Remote | 8 Hrs/Day | Contract-to-Hire
+Required Qualifications
+Proven experience in machine learning engineering, specifically with a strong focus on natural language processing techniques.
+Proficiency in Python and related machine learning libraries and frameworks.
+Experience in deploying machine learning models in production and handling the entire model lifecycle.
+Strong problem-solving skills and the ability to work with large datasets and complex models.
+Excellent communication skills, with the ability to convey intricate technical concepts to non-technical stakeholders.
+Passion for continuous learning and staying updated with the latest trends and technologies in machine learning and NLP fields.
+Key Responsibilities
+Lead strategic planning and execution of machine learning projects, ensuring alignment with business goals and objectives.
+Design and implement robust methodologies for improving model accuracy and efficiency.
+Collaborate with data scientists and analysts to create integrated solutions that drive data-driven insights and decision-making.
+Streamline the machine learning operations process from development to deployment, ensuring best practices are followed.
+Oversee the entire lifecycle of machine learning projects, from conceptualization and data collection to model deployment and monitoring.
+Analyze operational performance and derive actionable insights to enhance the system's effectiveness and accuracy.
+1f:T99d,About the job
+Key Responsibilities:
+Model Packaging & Serving: Containerize and optimize models (ONNX/TorchScript) for batch and real-time inference using Azure ML, Vertex AI, AKS/GKE, or TF Serving/TorchServe/Triton. Implement rollout strategies (A/B, canary, shadow, blue/green) with rollback controls.
+
+Pipelines & Reproducibility: Develop reusable training and inference pipelines with Azure ML Pipelines, Vertex AI Pipelines, or Kubeflow. Enforce reproducibility via MLflow (tracking/registry) and DVC (dataset versioning).
+
+Features & Data: Manage feature stores (Feast/Tecton) across ADLS/GCS, Synapse/BigQuery. Collaborate with Data Engineering on scalable ETL/ELT using ADF, Dataflow, and Databricks/Spark/Ray.
+
+Observability & Reliability: Instrument services with Prometheus, Grafana, and OpenTelemetry; define SLOs for latency and throughput. Monitor drift, bias, and performance using Evidently, WhyLabs, or Arize with alerting and runbooks.
+
+CI/CD & Automation: Implement CI/CD for code, data, and models using GitHub Actions, Azure DevOps, or Cloud Build. Automate infrastructure with Terraform/IaC and enforce policy-as-code.
+
+Security & Compliance: Manage IAM/RBAC, secrets (Key Vault, Secret Manager), artifact signing, and PII controls; maintain audit trails.
+
+Activation & Integration: Deliver predictions to Salesforce/Gainsight via APIs or connectors; enable reverse-ETL and event-driven workflows. Publish curated outputs to BI semantic layers (Power BI, Looker, Tableau).
+
+Cost & Performance: Optimize compute (CPU/GPU), autoscaling, and caching; track cost per 1K predictions and batch efficiency.
+
+Required Skills:
+
+Experience: 6–10+ years in ML Engineering/MLOps/Platform; shipped multiple production ML/DL services.
+
+Languages & Frameworks: Python (FastAPI/Flask), SQL, PyTorch/TensorFlow; Bash; Git.
+
+Serving & Pipelines: Azure ML (endpoints/pipelines), Vertex AI (endpoints/pipelines), Kubeflow, TorchServe/TF Serving/Triton; ONNX/TorchScript.
+
+Data & Distributed: Spark/Ray/Databricks; BigQuery, Synapse; ADLS, GCS.
+
+MLOps: MLflow (tracking/registry), DVC (data versioning), Feast/Tecton (feature store).
+
+Cloud & Orchestration: AKS/GKE, Docker, Kubernetes; Azure Data Factory, and GCP Dataflow.
+
+CI/CD & IaC: GitHub Actions/Azure DevOps/Cloud Build; Terraform (or Bicep); Helm.
+
+Observability & Quality: Prometheus/Grafana, OpenTelemetry, ELK
+
+Integrations: APIs/webhooks for Salesforce and Gainsight; reverse‑ETL patterns.
+
+20:T62d,About the job
+Daily Task:
+
+• Working on Agile Stories related to ServiceNow Discovery, Incidents, and Service Requests.
+
+• Managing ServiceNow Discovery. Create and maintain patterns, probes, and sensors to accommodate internal discovery requirements.
+
+• Establishing and maintaining discovery schedules.  
+
+• Monitoring discovery results, reconciling, and addressing any anomalies.
+
+• Proactively plans capacity, patches, and upgrades of ServiceNow MID servers and maintains and configures appropriately.
+
+Roles & Responsibility:
+
+• 6+ years of experience and shown success with the design, build and implementation of a CMDB, ServiceNow Discovery and ServiceNow Service Mapping
+
+• Development experience on ServiceNow platform with expertise on ITOM
+
+• Experienced ServiceNow CMDB expert (certifications preferred)
+
+• Experienced ServiceNow Administrator/Developer (certifications preferred)
+
+• Comprehensive understanding and background in ServiceNow Discovery, including Cloud Discovery and how it should populate the CMDB.
+
+• Service mapping, MID server configuration, data mapping.
+
+• Integration experience between ServiceNow and external tools/systems or experience with Integration Hub a plus
+
+• Strong experience with ServiceNow out-of-box functionalities
+
+• Strong knowledge of IP subnets to develop effective ServiceNow Discovery schedules.
+
+• Knowledge of protocols such as HTTP, TCP, SNMP, SOAP, and REST
+
+• System administration experience using SHELL/BASH and/or Power Shell
+
+Familiarity with XML and JSON/script language concepts.
+
+21:T92a,Design, development, and implementation of performant ETL pipelines using the Python API (PySpark) of Apache Spark on AWS EMR.
+
+Writing reusable, testable, and efficient code
+
+Integration of data storage solutions in Spark—especially with AWS S3 object storage. Performance tuning of PySpark scripts.
+
+Need to ensure overall build delivery quality is good and on-time delivery is done at all times.
+
+Should be able to handle meetings with customers with ease.
+
+Need to have excellent communication skills to interact with the customer.
+
+Be a team player and willing to work in an onsite-offshore model and mentor other folks in the team (onsite as well as offshore)
+
+ 
+
+*5+ years of experience in programming with Python. Strong proficiency in python
+
+*Familiarity with functional programming concepts
+
+*3+ years of hands-on experience in developing ETL data pipelines using pySpark on AWS EMR
+
+*Experience in building pipelines and data lakes for large enterprises on AWS
+
+*Good understanding of Spark’s Dataframe and API
+
+*Experience in configuring EMR clusters on AWS
+
+*Experience in dealing with AWS S3 object storage from Spark.
+
+*Experience in troubleshooting Spark jobs. Knowledge of monitoring spark jobs using Spark UI
+
+*Performance tuning of Spark jobs.
+
+*Understanding fundamental design principles behind business processes
+
+Process Knowledge and Expertise:
+
+UK TIME ZONE
+
+Dynamics Monk
+
+Demonstrated experience in change management processes, including understanding of governance frameworks and preparation of supporting artifacts required for approvals.
+
+Strong clarity on the path to production, with hands-on involvement in deployments, testing cycles, and obtaining business sign-offs.
+
+Proven track record in technical solution design, with the ability to provide architectural guidance and support implementation strategies.
+
+ Databricks-Specific Skills:
+
+Experience in at least developing and delivering end-to-end Proof of Concept (POC) solutions covering the below:
+
+Basic proficiency in Databricks, including creating jobs and configuring clusters.
+
+Exposure to connecting external data sources (e.g., Amazon S3) to Databricks.
+
+Understanding of Unity Catalog and its role in data governance.
+
+Familiarity with notebook orchestration and implementing modular code structures to enhance scalability and maintainability.8:[["$","$L14",null,{}],["$","main",null,{"className":"max-w-7xl mx-auto px-4 md:px-8 py-16 space-y-12","children":["$","$L15",null,{"initialJobs":[{"id":18,"title":"Hyperion EPM Analyst","description":"$16","category":"JOB Type CONTRACT","location":"India","salary":"As your interview","experience_required":"6 Years","qualification_required":"B.Tech","application_deadline":"2025-11-21T00:00:00","is_active":true,"created_at":"2025-11-06T06:35:44","updated_at":"2025-11-15T17:57:56"},{"id":17,"title":"Solution Architect ","description":"$17","category":"JOB Type CONTRACT","location":"Bengaluru, Karnataka, India","salary":"As your interview","experience_required":"8 Years","qualification_required":"B.Tech","application_deadline":"2025-11-21T00:00:00","is_active":true,"created_at":"2025-11-06T06:32:01","updated_at":"2025-11-15T17:58:19"},{"id":16,"title":"AEM Form Backend Developer","description":"$18","category":"JOB Type CONTRACT","location":"Bengaluru, Karnataka, India","salary":"As your interview","experience_required":"4-12 Years","qualification_required":"B.Tech","application_deadline":"2025-11-20T00:00:00","is_active":true,"created_at":"2025-11-06T06:26:38","updated_at":"2025-11-15T17:58:33"},{"id":15,"title":"Data Science Offshore Lead (Life Sciences)","description":"$19","category":"JOB Type CONTRACT","location":"Pune, Maharashtra, India","salary":"As your interview","experience_required":"6-7 Years","qualification_required":"B.tech","application_deadline":"2025-11-20T00:00:00","is_active":true,"created_at":"2025-11-06T06:22:07","updated_at":"2025-11-15T17:58:58"},{"id":14,"title":"Senior Golang Developer","description":"$1a","category":"JOB Type CONTRACT","location":"Bengaluru, Karnataka, India","salary":"As your interview","experience_required":"7-8 Years","qualification_required":"B.Tech","application_deadline":"2025-11-20T00:00:00","is_active":true,"created_at":"2025-11-06T06:19:25","updated_at":"2025-11-15T17:59:23"},{"id":13,"title":"Python Lead","description":"$1b","category":"JOB Type CONTRACT","location":"Hyderabad, Telangana, India","salary":"As your interview","experience_required":"13-14 Years","qualification_required":"B.tech","application_deadline":"2025-11-19T00:00:00","is_active":true,"created_at":"2025-11-06T06:16:16","updated_at":"2025-11-15T17:59:35"},{"id":12,"title":"SDET (Mobile Automation) – C2H","description":"$1c","category":"Job Type CONTRACT","location":"Bengaluru, Karnataka, India","salary":"As your interview","experience_required":"3-6 Years","qualification_required":"B.Tech","application_deadline":"2025-11-20T00:00:00","is_active":true,"created_at":"2025-11-06T06:13:51","updated_at":"2025-11-15T18:00:00"},{"id":11,"title":"Sr. Python Dev","description":"$1d","category":"JOB Type CONTRACT","location":"Remote, India","salary":"As your interview","experience_required":"5-6 Years","qualification_required":"B.Tech","application_deadline":"2025-11-18T00:00:00","is_active":true,"created_at":"2025-11-06T06:10:46","updated_at":"2025-11-15T18:00:27"},{"id":10,"title":"LLM – Python ML","description":"$1e","category":"JOB CONTRACT","location":"Remote, India","salary":"As your interview","experience_required":"4-5 Years","qualification_required":"B.Tech","application_deadline":"2025-11-17T00:00:00","is_active":true,"created_at":"2025-11-06T06:07:03","updated_at":"2025-11-15T18:00:38"},{"id":9,"title":"Senior ML Platform Engineer","description":"$1f","category":"JOB CONTRACT","location":"Remote, Noida, Uttar Pradesh, India","salary":"As your interview","experience_required":"6-8 Years","qualification_required":"B.Tech","application_deadline":"2025-11-17T00:00:00","is_active":true,"created_at":"2025-11-06T06:04:01","updated_at":"2025-11-15T18:01:05"},{"id":8,"title":"Solution Architect","description":"$20","category":"JOB CONTRACT","location":"Remote, India","salary":"As your interview","experience_required":"6 Years","qualification_required":"Engineering, Infrastructure and Operations","application_deadline":"2025-11-14T00:00:00","is_active":true,"created_at":"2025-11-06T05:57:43","updated_at":"2025-11-15T18:01:15"},{"id":7,"title":"AWS Data Engineer","description":"$21","category":"JOB  Type CONTRACT","location":"Remote, India","salary":"As your interview","experience_required":"3-6 Years","qualification_required":"B.Tech , M.Tech, B.C.A, M.C.A","application_deadline":"2025-11-14T00:00:00","is_active":true,"created_at":"2025-11-04T17:37:21","updated_at":"2025-11-15T18:01:31"}]}]}],"$L22"]
+23:I[9837,["5707","static/chunks/5707-f5f28b909f188dc8.js","8024","static/chunks/8024-10ea38a22915d993.js","2619","static/chunks/2619-04bc32f026a0d946.js","416","static/chunks/416-c0e8d59e916ecb56.js","208","static/chunks/208-c6d55a755062f649.js","7751","static/chunks/7751-c01e47560133722b.js","8415","static/chunks/8415-0f4b3e43be24b652.js","989","static/chunks/989-4801083a2a961c8b.js","7641","static/chunks/7641-4cabd5aa7ed9d952.js","9897","static/chunks/9897-3bedfe1b6676274d.js","593","static/chunks/593-faef781af43f0f90.js","4257","static/chunks/app/career/page-f20055ecc88fbaef.js"],"default"]
+22:["$","$L23",null,{}]
